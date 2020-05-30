@@ -4,7 +4,7 @@ After Effectsでレベルメータを作る時は、Trapcode Sound keyを使う�
   
 オーディオスペクトラムで適当なレベルメータを描画してその画像から音のデータをjsonに変換します。
 
-出力したjsonはスクリプトでキーフレームに変換します。  
+出力したjsonはスクリプト(soundBars.jsx)でキーフレームに変換します。  
 
 
 # 使い方
@@ -22,6 +22,12 @@ After Effectsでレベルメータを作る時は、Trapcode Sound keyを使う�
   
 exportでjsonに書き出しです。  
   
+json2.jsxinc  
+bryScriptLib.jsxinc  
+soundBars.jsx  
+の三つをScriptUI Panelsフォルダにコピーしてください。  
+
+3000F位の変換は結構時間がかかります。
 スクリプトで変換したら、エクスプレッションで使います。  
 
 
