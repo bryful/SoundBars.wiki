@@ -11,6 +11,9 @@ After Effectsでレベルメータを作る時は、Trapcode Sound keyを使う�
 　AepSampleフォルダの中にあるSaundBars_CS6.aepを見てください。  
 横方向が強さ、縦の1ピクセル毎がレベルのチャンネルです。  
   
+![soundBars_0091](https://user-images.githubusercontent.com/50650451/83330899-3e926b80-a2cd-11ea-80aa-366c18807527.png)  
+
+上の絵のようなものをオーディオスペクトラムで作成します。  
 チャンネルを増やすにはいろいろパラメータを変更してください。
   
 書き出し画像は8bitx3のpngでお願いします。  
